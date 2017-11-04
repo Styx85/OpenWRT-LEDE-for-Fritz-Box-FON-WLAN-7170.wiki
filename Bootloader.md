@@ -7,6 +7,7 @@ Steps to enter Adam2/Eva Bootloader via FTP (under construction)
 5. Login: user adam2; password adam2. Now you have access to the bootloader.
 
 Continue HowTo flash an image
+
 6. set mode to passive "passive" and binary "bin"
 7. "quote MEDIA FLSH"
 8. "set 'image' mtd1" wait until finished
