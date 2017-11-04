@@ -10,6 +10,6 @@ Continue HowTo flash an image
 
 6. set mode to debug "debug", passive "passive" and binary "bin"
 7. "quote MEDIA FLSH"
-8. "set 'image' mtd1" wait until finished. Never! write to mtd2, thats your bootloader.
+8. "put 'image' mtd1" wait until finished. Never! write to mtd2, thats your bootloader.
 9. "quote REBOOT"
 10. "exit"
