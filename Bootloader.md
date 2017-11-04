@@ -12,4 +12,4 @@ Continue HowTo flash an image
 7. "quote MEDIA FLSH"
 8. "put 'image' mtd1" wait until finished. Never! write to mtd2, thats your bootloader.
 9. "quote REBOOT"
-10. "exit" and enjoy your flashed image after reboot.
+10. "quit" and enjoy your flashed image after reboot.
