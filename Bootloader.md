@@ -1,4 +1,4 @@
-Steps to enter Adam2 Bootloader via FTP (under construction)
+Steps to enter Adam2/Eva Bootloader via FTP (under construction)
 
 1. Establish a direct connection via ethernet between your Laptop/pc and the Fritz!Box.
 2. Set a static IP (NOT! ), for example ... //Subnet Mask ...
