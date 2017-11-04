@@ -8,7 +8,7 @@ Steps to enter Adam2/Eva Bootloader via FTP (under construction)
 
 Continue HowTo flash an image
 
-6. set mode to passive "passive" and binary "bin"
+6. set mode to debug "debug", passive "passive" and binary "bin"
 7. "quote MEDIA FLSH"
 8. "set 'image' mtd1" wait until finished. Never! write to mtd2, thats your bootloader.
 9. "quote REBOOT"
